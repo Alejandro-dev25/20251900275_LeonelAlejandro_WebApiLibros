@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "DgnNxFJgZE8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\aleja\\Desktop\\20251900275_LeonelAlejandro_WebApiLibros\\20251900275_LeonelAlejandro_WebApiLibros\\20251900275_LeonelAlejandro_WebApiLibros.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\aleja\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.3\\microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
+    "C:\\Users\\aleja\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

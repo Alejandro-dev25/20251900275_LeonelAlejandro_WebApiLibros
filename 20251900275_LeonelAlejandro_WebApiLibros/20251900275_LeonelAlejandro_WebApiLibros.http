@@ -1,0 +1,6 @@
+@_20251900275_LeonelAlejandro_WebApiLibros_HostAddress = http://localhost:5190
+
+GET {{_20251900275_LeonelAlejandro_WebApiLibros_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
